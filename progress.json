@@ -1,5 +1,5 @@
 {
-  "functions_documented": 26648,
+  "functions_documented": 26649,
   "implementation_ready": 93,
   "drafts": 8,
   "quarantined": 0,
@@ -9,8 +9,8 @@
   "service_status": "running",
   "revision_pending": 1,
   "blocked": 0,
-  "remaining_source_units": 5541,
-  "last_health_update": 1796836314.972758,
+  "remaining_source_units": 5540,
+  "last_health_update": 1796836377.765431,
   "writer_slots": 4,
   "reviewer_slots": 1
 }
